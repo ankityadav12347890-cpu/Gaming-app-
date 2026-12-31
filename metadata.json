@@ -1,0 +1,6 @@
+{
+  "name": "VidyaSetu",
+  "description": "Bilingual (Hindi + English) Indian school management app for online admissions with SMS alerts, fee reminders with UPI payment links, daily attendance tracking, and roll-number + DOB report cards with PDF download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
